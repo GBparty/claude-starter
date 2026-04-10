@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Build
+dist/
+
+# Logs
+logs/
+*.log
+
+# Environment (sensitive data)
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Test
+coverage/
+
+# Claude Code
+.claude/*
+!.claude/settings.json
+!.claude/hooks/
+.claude/settings.local.json
